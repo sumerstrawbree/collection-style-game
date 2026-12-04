@@ -25,7 +25,7 @@ function setup() {
   fallingObjectImg.resize(50,0);
   
   //Create catcher 
-  catcher = new Sprite(200,380,catcherImg.width,catcherImg.height, "k");
+  catcher = new Sprite(200,348,catcherImg.width,catcherImg.height, "k");
   catcher.image = catcherImg;
   catcher.color = color(95,158,160);
   
